@@ -2,6 +2,11 @@
 
 Two attempts to compute with delay lines, simulated and benched.
 
+<p align="center">
+  <a href="https://drksci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/by-drksci-dark.svg"><img src="https://drksci.com/badge/by-drksci.svg" alt="by drksci" height="20"></picture></a>
+  &nbsp;<a href="https://drksci.com/crosstalk"><b>Read the write-up on drksci.com</b></a>
+</p>
+
 **Delay Tensor** treats a bundle of coupled transmission lines as a fixed reservoir in front of a linear readout. Its one clear win, temporal XOR (0.724 raw, 0.995 reservoir), turned out under ablation to belong to the per-slot tanh, not the coupling. The recurrence matches ngspice to 5.27e-16.
 
 **DLNN** trains ternary {-1, 0, +1} weights into the taps of an LC delay line, so the board's pick-and-place file is the model. It scores 0.878 on the simulated board line and 0.17 on the board as first drawn, until a gain bug is fixed, with a 0.6-point spread over 1,000 simulated boards.
@@ -60,3 +65,9 @@ Full commands and versions: [packages/dlnn/docs/reproducibility.md](packages/dln
 ## Archive
 
 The original June 2026 `phase-lattice-sim` workspace lives outside this repository, with its own history, and is kept as a reference only.
+
+## Support
+
+Every number here is simulated: nothing has been fabricated or measured. The goal is a first board on the bench, so the simulator finally has to answer to copper. Shout a beer and it goes toward the board run.
+
+<p><a href="https://ko-fi.com/Z6F22BJVPR"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/shout-a-beer-dark.svg"><img src="https://drksci.com/badge/shout-a-beer.svg" alt="Shout a beer on Ko-fi" height="20"></picture></a></p>
